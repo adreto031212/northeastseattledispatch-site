@@ -4,6 +4,8 @@
 
 ## Key pages
 - [This week in Northeast Seattle](https://www.northeastseattledispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Northeast Seattle road closures this week](https://www.northeastseattledispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Northeast Seattle this weekend](https://www.northeastseattledispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
 - [Northeast Seattle news](https://www.northeastseattledispatch.com/news/): every story, newest first
 - [Reader asked](https://www.northeastseattledispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.northeastseattledispatch.com/standards/): publisher, sources, sponsors, corrections
